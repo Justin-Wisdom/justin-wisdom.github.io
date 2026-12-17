@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08111b">
+  <meta name="description" content="给 DeepSeek Harness 安排一位蓝西装搭子，再配一条会发光的大肥鱼：梁武峰插件的整活记录。">
+  <title>当我给 AI 打工界安排了一位西装猛男 · 月下手记</title>
+  <style>
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#07101a url('assets/moonlit-plum-room.png') center/cover fixed;color:#e9eff2;font:16px/2 "Noto Serif SC","Songti SC",serif}body:before{content:"";position:fixed;inset:0;z-index:-1;background:rgba(3,9,16,.83)}a{color:#a7e2e7}a:hover{color:#fff}.wrap{width:min(880px,calc(100% - 36px));margin:auto}.nav{padding:28px 0;color:#b8c7d2;font-size:14px}.nav a{text-decoration:none}.article{margin:40px 0 70px;padding:clamp(24px,6vw,66px);border:1px solid rgba(225,239,244,.24);border-radius:28px 28px 70px 28px;background:rgba(7,16,26,.89);box-shadow:0 22px 55px #0008}.kicker{color:#e7c98e;letter-spacing:.15em;font-size:12px}.article h1{font-size:clamp(31px,5vw,52px);line-height:1.35;margin:15px 0 18px}.lead{font-size:18px;color:#c6d7df}.article h2{margin:55px 0 12px;font-size:25px;color:#e7c98e}.article p{color:#d3dfe5}.article blockquote{margin:32px 0;padding:4px 20px;border-left:3px solid #a7e2e7;color:#b8c7d2}.article img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #ffffff30}.article figure{margin:32px 0}.article figcaption{color:#9aadb9;font-size:13px;margin-top:8px;text-align:center}.article code{color:#bceaf1}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}.links a{padding:9px 18px;border:1px solid #a7e2e780;border-radius:999px;text-decoration:none}.footer{text-align:center;padding-bottom:40px;color:#9caeba;font-size:12px}@media(max-width:540px){.article{margin-top:12px;border-radius:24px}.article h2{margin-top:40px}body{background-attachment:scroll}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="./#journal">← 返回月下手记</a>　/　项目整活</nav>
+    <main class="article">
+      <p class="kicker">2026.12.17 · 项目 / 整活</p>
+      <h1>当我给 AI 打工界安排了一位西装猛男</h1>
+      <p class="lead">事情的起因很简单：看 Agent 一个人默默工作，总觉得它缺一位气场强大的监工。于是，我把梁武峰请进了聊天框。</p>
+      <blockquote>平时按兵不动，开工自带大鱼。嘘——先让 Agent 思考。</blockquote>
+
+      <h2>01 / 首先，他得够强壮</h2>
+      <p>最初的设想是一只只属于 DeepSeek Harness 的宠物：蓝西装、眼镜、标志性的“嘘”，话筒就不必带进来了。第一版有点太像卡通手办，气势差了那么一点。于是方向调整为更贴近原图的写实形象，顺便把肩膀、胸膛和手臂的力量感安排上。</p>
+      <p>现在的他安静地待在会话角落，平时不跑到系统桌面去打扰其他应用。看起来像在说：你先输入需求，我在这儿镇场。</p>
+      <figure><img src="assets/wufeng/idle.png" alt="梁武峰插件在 DSH 会话中的待机状态"><figcaption>待机：安静，但看起来很有主见。</figcaption></figure>
+
+      <h2>02 / Agent 一动，大肥鱼就来了</h2>
+      <p>当然，只站着还不够。任务开始时，一条接近原图轮廓的蓝色大肥鱼会从背后现身，海浪和星光也跟着登场。画面走深蓝描金路线：不是热闹地放烟花，而是让人感觉这项任务仿佛突然有了自己的海上背景音乐。</p>
+      <p>鲸鱼轻轻浮动，星星轮流闪烁；任务结束，它们再慢慢淡去，只留人物。前后过渡特意调得柔和一点，争取不让每次开工都像打开了另一个次元的大门。</p>
+      <figure><img src="assets/wufeng/active.png" alt="Agent 运行时人物身后出现蓝色大鱼、海浪与星光"><figcaption>运行中：大鱼就位，氛围组上班。</figcaption></figure>
+
+      <h2>03 / 除了整活，也能好好相处</h2>
+      <p>人物可以直接拖动位置，插件会记住放在哪里；也可以用方向键微调，双击或按 <code>Home</code> 回到默认位置。它跟随当前会话的运行状态，不需要手动切换“开工特效”。</p>
+      <p>实现上，它是一个 DSH 插件：通过会话界面的扩展位置挂载，读取当前会话是否运行，再用前端动画处理鲸鱼、星光与切换。没有额外的桌面悬浮窗，也不替 Agent 干活——它负责的主要是气势。</p>
+
+      <h2>04 / 一点小小的项目总结</h2>
+      <p>从“做个宠物”，到“再强壮一点”，再到“这个黑圈太丑，能不能像一幅画”，最后还要把大鱼做得像原图一些——这大概就是一个正经项目逐渐变得好玩的过程。</p>
+      <p>它未必能让任务跑得更快，但至少等待的时候，右下角多了一位可靠的围观群众。至于蓝色大肥鱼？那是项目的灵魂，不接受反驳。</p>
+      <div class="links"><a href="https://github.com/Justin-Wisdom/dsh-wufeng">查看插件仓库 ↗</a><a href="./#journal">← 返回手记</a></div>
+    </main>
+    <footer class="footer">© 2026 潇潇轻尘 · 愿微光长照，来路可寻。</footer>
+  </div>
+</body>
+</html>
