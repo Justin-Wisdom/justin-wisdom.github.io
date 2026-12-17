@@ -165,7 +165,7 @@ dialog a { gap: 12px; width: fit-content; color: var(--pine) }
   .school { grid-template-columns: auto 1fr; row-gap: 10px }
   .school time { grid-column: 2 }
 }
-@media (max-width: 860px) {
+@media (max-width: 1000px) {
   .menu { display: inline-flex; align-items: center; height: 42px; width: 32px; justify-content: end }
   .menu .icon { width: 24px; height: 24px }
   .menu[aria-expanded=true] .icon { transform: rotate(90deg) }
