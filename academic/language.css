@@ -1,0 +1,18 @@
+.language-switch {
+  display: flex; align-items: center; gap: 7px; white-space: nowrap;
+  font-size: 13px; min-height: 40px; color: var(--muted);
+}
+.language-switch .icon { width: 17px; height: 17px }
+.language-switch:hover .icon { transform: rotate(-24deg) }
+html[lang='en'] .prose [lang='zh-CN'], html[lang='zh-CN'] .prose [lang='en'] { display: none }
+.prose p[lang='zh-CN']:nth-child(2) { margin-top: 0 }
+html[lang='zh-CN'] .prose { line-height: 1.95; letter-spacing: .02em }
+html[lang='zh-CN'] h2 { font-size: clamp(33px, 4vw, 58px); letter-spacing: .02em; line-height: 1.35 }
+html[lang='zh-CN'] .awards p,html[lang='zh-CN'] .school .title { font-family: var(--sans); font-size: clamp(16px, 1.35vw, 21px); line-height: 1.75 }
+html[lang='zh-CN'] dialog h2 { font-size: 32px }
+html[lang='zh-CN'] .baseline { font-size: 12px }
+@media (max-width: 560px) {
+  html[lang='zh-CN'] h1 { display: flex; flex-direction: column-reverse; align-items: flex-start; justify-content: center; gap: 7px }
+  html[lang='zh-CN'] h1 [lang='zh-CN'] { font-size: .94em; margin: 0 }
+  html[lang='zh-CN'] h1 [lang='en'] { font-size: .66em }
+}
